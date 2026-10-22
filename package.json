@@ -1,6 +1,6 @@
 {
   "name": "sanity-plugin-sgntech-interview",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Interview blocks for Sanity Studio — question and answer pairs with speakers, timestamps and a note when an answer was translated.",
   "keywords": [
     "sanity",
@@ -64,13 +64,13 @@
     "styled-components": "^6.5.0",
     "typescript": "^6.0.3",
     "vitest": "^3.2.4",
-    "@portabletext/react": "^7.0.1",
+    "@portabletext/react": "^8.0.1",
     "@portabletext/types": "^4.0.2"
   },
   "peerDependencies": {
     "react": "^19.2",
     "sanity": "^6.9.2",
-    "@portabletext/react": "^3 || ^4 || ^5 || ^6 || ^7"
+    "@portabletext/react": "^3 || ^4 || ^5 || ^6 || ^7 || ^8"
   },
   "engines": {
     "node": ">=20.19 <22 || >=22.12"
