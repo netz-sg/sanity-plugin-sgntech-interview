@@ -5,6 +5,7 @@
   "keywords": [
     "sanity",
     "sanity-plugin",
+    "sanity-studio-plugin",
     "interview",
     "portable-text",
     "editorial",
@@ -52,38 +53,34 @@
   },
   "devDependencies": {
     "@sanity/browserslist-config": "^1.0.5",
-    "@sanity/pkg-utils": "^11.0.17",
-    "@sanity/plugin-kit": "^10.0.3",
+    "@sanity/pkg-utils": "^14.3.8",
+    "@sanity/plugin-kit": "^12.3.0",
     "@types/react": "^19.2.18",
-    "oxfmt": "^0.61.0",
-    "oxlint": "^1.77.0",
-    "oxlint-tsgolint": "^7.0.2001",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.100.0",
+    "oxlint-tsgolint": "^7.1.2000",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "sanity": "^6.20.0",
-    "styled-components": "^6.5.0",
+    "sanity": "^7.1.0",
+    "styled-components": "^6.7.0",
     "typescript": "^6.0.3",
     "vitest": "^3.2.4",
     "@portabletext/react": "^8.0.1",
     "@portabletext/types": "^4.0.2"
   },
   "peerDependencies": {
-    "react": "^19.2",
-    "sanity": "^6.9.2",
+    "react": "^19.2.2",
+    "sanity": "^6.27.0 || ^7.0.0",
     "@portabletext/react": "^3 || ^4 || ^5 || ^6 || ^7 || ^8"
   },
   "engines": {
-    "node": ">=20.19 <22 || >=22.12"
+    "node": ">=22.12"
   },
   "browserslist": "extends @sanity/browserslist-config",
   "publishConfig": {
     "exports": {
-      ".": {
-        "default": "./dist/index.js"
-      },
-      "./render": {
-        "default": "./dist/render.js"
-      },
+      ".": "./dist/index.js",
+      "./render": "./dist/render.js",
       "./package.json": "./package.json"
     }
   },
@@ -94,5 +91,11 @@
     "@portabletext/react": {
       "optional": true
     }
-  }
+  },
+  "inlinedDependencies": {
+    "@portabletext/types": "4.0.3"
+  },
+  "sideEffects": [
+    "./dist/index.js"
+  ]
 }
