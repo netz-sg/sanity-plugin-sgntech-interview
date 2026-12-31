@@ -31,7 +31,7 @@
 npm install sanity-plugin-sgntech-interview
 ```
 
-Sanity Studio 6.9.2 or newer (Sanity UI v4) and React 19.2. For Studio v5 or older v6 releases, install version 1.x. `@portabletext/react` is an optional peer — only the
+Sanity Studio 6.27 or newer, or Studio 7 (Sanity UI v4), React 19.2.2 and Node.js 22.12 or newer. For Studio v5 or v6 releases before 6.9.2, install version 1.x; for 6.9.2 to 6.26, version 2.x. `@portabletext/react` is an optional peer — only the
 renderer needs it, and only when the site does not pass its own.
 
 ## Usage
